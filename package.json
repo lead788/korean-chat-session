@@ -1,6 +1,6 @@
 {
   "name": "korean-chat-session",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "대화 맥락을 서버에 저장하며 이어가는 LLM 대화 세션을 관리하는 Node.js 라이브러리 | Manage persistent LLM conversation sessions.",
   "keywords": [
     "korean",
