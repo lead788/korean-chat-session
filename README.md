@@ -151,7 +151,7 @@ console.log(result);
   "data": {
     "session_id": "llms_0f1e2d3c4b5a69788796a5b4",
     "title": "반품 상담",
-    "model": "deepseek-flash",
+    "model": "MODEL_ID",
     "message_count": 2,
     "created_at": "2026-10-27T01:00:00.000Z",
     "updated_at": "2026-10-27T01:02:10.000Z",
